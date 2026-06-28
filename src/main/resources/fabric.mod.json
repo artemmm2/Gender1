@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "wildfire_gender",
+	"version": "${version}",
+	"name": "Wildfire's Female Gender Mod",
+	"description": "A female gender mod for Minecraft.",
+	"authors": [
+		"WildfireRomeo"
+	],
+	"contact": {
+		"homepage": "https://github.com/WildfireRomeo/WildfireGender",
+		"sources": "https://github.com/WildfireRomeo/WildfireGender"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/wildfire_gender/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.wildfire.main.WildfireGender"
+		]
+	},
+	"mixins": [
+		"wildfire_gender.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
